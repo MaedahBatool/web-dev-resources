@@ -61,6 +61,8 @@ A curated list of free web resources to kick start learning web development.
 - Generators, Advanced Iterations in JavaScript: (https://javascript.info/generators-iterators)
 - Modules in JavaScript: (https://javascript.info/modules)
 
+- JSON large numbers and JavaScript precision (BestJSON): (https://bestjson.com/learn/json-large-numbers)
+
 ## Python
 
 - Python Tutorial by W3Schools: (https://www.w3schools.com/python/)
